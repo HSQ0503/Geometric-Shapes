@@ -17,9 +17,9 @@ const bodyFont = IBM_Plex_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Impossible Forms — An Interactive Geometry Atlas",
+  title: "Impossible Forms: Interactive Geometry Atlas",
   description:
-    "Explore five mathematical shapes that bend intuition: the Möbius strip, Klein bottle, Gabriel's horn, Reuleaux triangle, and Koch snowflake.",
+    "Interactive models and construction notes for the Möbius strip, Klein bottle, Gabriel's horn, Reuleaux triangle, and Koch snowflake.",
   keywords: [
     "geometry",
     "mathematics",

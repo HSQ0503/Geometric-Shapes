@@ -112,7 +112,7 @@ export function GeometryGallery() {
           </div>
 
           <p className="header-caption hidden md:block">
-            Field notes on mathematically awkward objects · drawn live in code
+            Five shapes built from equations in the browser
           </p>
 
           <div className="header-actions">
@@ -183,11 +183,11 @@ export function GeometryGallery() {
             </span>
             <div className="stage-meta stage-meta--top">
               <span>Geometry monitor</span>
-              <span>Mesh / realtime</span>
+              <span>Triangle mesh / live</span>
             </div>
             <div className="stage-meta stage-meta--bottom">
               <span className="stage-instruction">
-                <Move3D size={14} aria-hidden="true" /> Drag to inspect · Scroll to zoom
+                <Move3D size={14} aria-hidden="true" /> Drag to rotate. Scroll to zoom.
               </span>
             </div>
 
@@ -237,7 +237,7 @@ export function GeometryGallery() {
           <div className="info-panel__inner" key={activeShape.id}>
             <p className="classification">
               <span aria-hidden="true" />
-              Specimen {activeShape.index} · {activeShape.classification}
+              Specimen {activeShape.index} / {activeShape.classification}
             </p>
 
             <h1>{activeShape.name}</h1>
