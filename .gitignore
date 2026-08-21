@@ -1,0 +1,22 @@
+# dependencies
+/node_modules
+
+# next.js
+/.next/
+/out/
+
+# production
+/build
+
+# local
+.DS_Store
+*.pem
+.env*
+
+# logs
+npm-debug.log*
+
+# typescript
+*.tsbuildinfo
+next-env.d.ts
+
